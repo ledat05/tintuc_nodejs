@@ -1,0 +1,19 @@
+<div class="col-md-3 ">
+    <ul class="list-group" id="menu">
+        <li href="#" class="list-group-item menu1 active">
+            Danh mục thể loại
+        </li>
+        <% listObj.forEach((obj)=> {%>
+        <li href="#" class="list-group-item menu1">
+            <%- obj.theloai.Ten %>
+        </li>
+        <ul>
+            <% obj.loaitins.forEach((loaitin)=> {%>
+            <li class="list-group-item">
+                <a href="/tintuc/loaitin/<%=loaitin.id%>"><%- loaitin.Ten %></a>
+            </li>
+            <% }) %>
+        </ul>
+        <% }) %>
+    </ul>
+</div>
